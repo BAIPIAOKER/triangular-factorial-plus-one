@@ -1,0 +1,4 @@
+* text=auto eol=lf
+lean/OAI/** linguist-vendored
+lean/LowJets.lean linguist-vendored
+lean/HeightBridge.lean linguist-vendored

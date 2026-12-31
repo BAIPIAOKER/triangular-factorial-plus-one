@@ -1,0 +1,44 @@
+Triangular numbers of the form n! + 1
+Third-party materials and changes
+
+The problem was asked by Santi Spadaro on MathOverflow.
+https://mathoverflow.net/questions/450771/a-variant-of-brocards-problem
+
+OpenAI mathematical library
+----------------------------
+lean/OAI/ contains 806 modules from the following Apache-2.0 code base.
+https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean
+
+The original blob identifiers are in credits/Tariolle/provenance/oai-blobs.txt.
+The license is reproduced in credits/Tariolle/provenance/OpenAI-Math-Apache-2.0.txt.
+Upstream source headers and attributions are preserved.
+
+The files in credits/ported-files.txt differ from the upstream blobs. They
+include Lean and Mathlib 4.33.1 compatibility changes. These cover import
+paths, tactic and lemma names, tensor-product induction, valuation bounds
+and some explicit inequalities. Ported files carry a notice at the top.
+
+FLT Short
+---------
+The compatibility work uses the FLT Short sources coordinated by
+Bartosz Naskręcki. The upstream provenance and credits for that distribution
+are preserved in credits/FLT-Short/. They describe the upstream distribution
+as a whole. The Fermat proof is outside the scope of this repository.
+https://nasqret.github.io/flt-short/sources.html
+
+Florent Tariolle
+----------------
+lean/LowJets.lean and lean/HeightBridge.lean come from Florent Tariolle's
+Brocard-Ramanujan formalization, used here in the Lean 4.33.1 environment.
+Copyright 2026 Florent Tariolle. Apache License, Version 2.0.
+https://github.com/Tariolle/brocard-ramanujan/tree/064826230832ae3fdbad50cc0b242df1a528839b
+
+credits/Tariolle/LICENSE and credits/Tariolle/NOTICE retain that project's
+license and original notices. The references in its NOTICE to the square
+problem, patch files and paper concern the upstream repository.
+
+Other dependencies
+------------------
+The Lean toolchain and packages in lake-manifest.json are installed separately.
+They retain their own licenses. Mathlib is pinned at
+https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474
